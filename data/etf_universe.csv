@@ -1,0 +1,11 @@
+ticker,name,asset_class,exp_return,stdev,expense
+VOO,S&P 500,EquityUS,0.08,0.18,0.0003
+VEA,Developed ex-US,EquityIntl,0.07,0.19,0.0005
+VWO,Emerging Markets,EquityEM,0.085,0.23,0.0008
+VB,US Small Cap,EquityUS,0.085,0.24,0.0005
+AGG,US Aggregate Bond,BondUS,0.04,0.06,0.0004
+BNDX,International Bond,BondIntl,0.035,0.06,0.0007
+IEF,US Interm Treasuries,BondUS,0.035,0.055,0.00015
+VNQ,US REIT,REIT,0.065,0.20,0.0012
+GLD,Gold,Commodity,0.03,0.16,0.0040
+BIL,US T-Bill (Cash),Cash,0.025,0.01,0.00014
